@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GetFit Gym</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav>
+        <div class="logo">GetFit's</div>
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#program">Program</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="navBtn">Join Now</button></li>
+        </ul>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="home" id="home">
+        <div class="homeText">
+            <h1>Commit To Be Fit</h1>
+            <h3>Once You See Result, It Becomes An Addiction</h3>
+            <p>
+                Train harder, stay consistent and transform your body with GetFit Gym.
+            </p>
+            <button>Join Now</button>
+        </div>
+
+        <div class="homeImg">
+            <img src="images/men.png" alt="Gym Fitness Man">
+        </div>
+    </section>
+
+    <!-- ================= PROGRAM SECTION ================= -->
+    <section class="program" id="program">
+        <h1>Our <span>Programs</span></h1>
+
+        <div class="programCards">
+            <div class="programCard">
+                <img src="images/dance.webp" alt="Dance Program">
+                <h2>Dance</h2>
+            </div>
+
+            <div class="programCard">
+                <img src="images/cardio.webp" alt="Cardio Program">
+                <h2>Cardio</h2>
+            </div>
+
+            <div class="programCard">
+                <img src="images/heavy.webp" alt="Workout Program">
+                <h2>Heavy Workout</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PLANS SECTION ================= -->
+    <section class="plans" id="plans">
+        <h1>Our <span>Plans</span></h1>
+
+        <div class="planCards">
+            <div class="planCard">
+                <i class="fa-solid fa-dumbbell"></i>
+                <h3>Basic Plan</h3>
+                <h2>₹999 / Month</h2>
+                <p>No Personal Trainer</p>
+                <p>Gym Access</p>
+                <button>Buy Plan</button>
+            </div>
+
+            <div class="planCard">
+                <i class="fa-solid fa-star"></i>
+                <h3>Premium Plan</h3>
+                <h2>₹1999 / Month</h2>
+                <p>Personal Trainer</p>
+                <p>Diet Plan</p>
+                <button>Buy Plan</button>
+            </div>
+
+            <div class="planCard">
+                <i class="fa-solid fa-gem"></i>
+                <h3>Diamond Plan</h3>
+                <h2>₹2999 / Month</h2>
+                <p>Personal Trainer</p>
+                <p>Diet + Supplements</p>
+                <button>Buy Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BLOG SECTION ================= -->
+    <section class="blog" id="blog">
+        <h1>Fitness <span>Blogs</span></h1>
+
+        <div class="blogCards">
+            <div class="blogCard">
+                <img src="images/blog1.jpg" alt="Abs Workout">
+                <h3>How To Build Abs</h3>
+                <p>Best exercises to build strong abs fast.</p>
+                <a href="#" target="_blank">Read More</a>
+            </div>
+
+            <div class="blogCard">
+                <img src="images/blog4.jpg" alt="Fat Loss">
+                <h3>Fat Loss Tips</h3>
+                <p>Simple diet and workout tips for fat loss.</p>
+                <a href="#" target="_blank">Read More</a>
+            </div>
+
+            <div class="blogCard">
+                <img src="images/blog5.jpg" alt="Muscle Gain">
+                <h3>Muscle Gain Guide</h3>
+                <p>Step-by-step muscle building strategy.</p>
+                <a href="#" target="_blank">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact" id="contact">
+        <h1>Contact <span>Us</span></h1>
+
+        <div class="contactBox">
+            <input type="text" id="name" placeholder="Enter Your Name">
+            <input type="tel" id="number" placeholder="Enter Mobile Number" maxlength="10">
+            <button onclick="submitForm()">Submit</button>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footerBox">
+            <h3>About Us</h3>
+            <p>GetFit Gym helps you stay fit, strong and confident.</p>
+        </div>
+
+        <div class="footerBox">
+            <h3>Programs</h3>
+            <p>Cardio</p>
+            <p>Dance</p>
+            <p>Strength</p>
+        </div>
+
+        <div class="footerBox">
+            <h3>Plans</h3>
+            <p>Basic</p>
+            <p>Premium</p>
+            <p>Diamond</p>
+        </div>
+
+        <div class="footerBox">
+            <h3>Contact</h3>
+            <p>+91 9876543210</p>
+            <p>getfit@gmail.com</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="index.js"></script>
+
+</body>
+</html>
